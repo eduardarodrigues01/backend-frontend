@@ -1,0 +1,21 @@
+{
+  "name": "aula_10-node",
+  "version": "1.0.0",
+  "description": "primeiro projeto utilizando node",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js localhost 3333"
+  },
+  "type": "module",
+  "author": "Eduarda Oliveira",
+  "license": "ISC",
+  "keywords": [],
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "install": "^0.13.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
